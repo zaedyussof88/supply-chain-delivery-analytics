@@ -1,11 +1,13 @@
-
 # Python cache
 __pycache__/
 *.py[cod]
+*$py.class
 
-# Virtual environment
+# Virtual environments
 .venv/
 venv/
+env/
+ENV/
 
 # Jupyter Notebook
 .ipynb_checkpoints/
@@ -16,10 +18,29 @@ venv/
 # Environment variables and secrets
 .env
 .env.*
+.envrc
+
+# Temporary files and logs
+*.tmp
+*.log
+
+# Python testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE settings
+.idea/
+.spyderproject
+.spyproject
+
+# Distribution and packaging
+build/
+dist/
+*.egg-info/
 
 # Original dataset - do not upload
 data/raw/
 
-# Temporary files
-*.tmp
-*.log
+# Streamlit secrets
+.streamlit/secrets.toml
